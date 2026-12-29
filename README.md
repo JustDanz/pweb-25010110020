@@ -1,8 +1,8 @@
 # Tugas 4 Pemrograman Web: Toko Produk
 
-- Nama : (isi nama lengkap)
+- Nama : Muhammad Dani Setiawan
 - NIM : 25010110020
-- Kelas : (isi kelas)
+- Kelas : A
 - Toko : Toko Elektronik "Sinar Jaya"
 
 ## Cara Menjalankan
