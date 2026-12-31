@@ -47,12 +47,12 @@ INSERT INTO kategori (kategori_name, kategori_keterangan) VALUES
 INSERT INTO produk (kategori_id, produk_kode, produk_name, produk_harga, produk_stok, produk_kondisi, produk_deskripsi, produk_gambar, produk_status) VALUES
 (1, 'PRD001', 'Samsung Galaxy A55', 4500000, 12, 'baru', '<p><b>Spesifikasi:</b></p><ul><li>RAM 8GB</li><li>Penyimpanan 256GB</li><li>Baterai 5000mAh</li></ul>', 'prod1.jpg', 1),
 (1, 'PRD002', 'iPhone 13 Bekas', 8500000, 5, 'bekas', '<p><b>Kondisi:</b> mulus, minus lecet kecil.</p><ul><li>RAM 4GB</li><li>Penyimpanan 128GB</li></ul>', 'prod2.jpg', 1),
-(1, 'PRD003', 'Xiaomi Redmi Note 13', 2800000, 20, 'baru', '<p>Smartphone entry-level dengan kamera 108MP.</p>', NULL, 0),
+(1, 'PRD003', 'Xiaomi Redmi Note 13', 2800000, 20, 'baru', '<p>Smartphone entry-level dengan kamera 108MP.</p>', 'prod8.jpg', 0),
 (2, 'PRD004', 'ASUS VivoBook 14', 7200000, 8, 'baru', '<p><b>Spesifikasi:</b></p><ul><li>Intel Core i5</li><li>RAM 8GB</li><li>SSD 512GB</li></ul>', 'prod3.jpg', 1),
-(2, 'PRD005', 'Lenovo IdeaPad Slim 3', 6500000, 6, 'bekas', '<p>Laptop bekas, kondisi baik.</p>', NULL, 1),
+(2, 'PRD005', 'Lenovo IdeaPad Slim 3', 6500000, 6, 'bekas', '<p>Laptop bekas, kondisi baik.</p>', 'prod9.jpg', 1),
 (3, 'PRD006', 'Charger USB-C 65W', 250000, 50, 'baru', '<p>Charger cepat untuk laptop dan ponsel.</p>', 'prod4.jpg', 1),
 (3, 'PRD007', 'Casing HP Universal', 45000, 100, 'baru', '<p>Casing silikon untuk berbagai ukuran ponsel.</p>', 'prod5.jpg', 1),
-(3, 'PRD008', 'Mouse Wireless', 120000, 30, 'baru', '<p>Mouse nirkabel 2.4GHz.</p>', NULL, 0),
+(3, 'PRD008', 'Mouse Wireless', 120000, 30, 'baru', '<p>Mouse nirkabel 2.4GHz.</p>', 'prod10.jpg', 0),
 (4, 'PRD009', 'Speaker Bluetooth JBL', 950000, 15, 'baru', '<p><b>Fitur:</b></p><ul><li>Bass kuat</li><li>Baterai 12 jam</li></ul>', 'prod6.jpg', 1),
 (4, 'PRD010', 'Earbuds TWS', 350000, 25, 'bekas', '<p>Earbuds nirkabel, kondisi baik.</p>', 'prod7.jpg', 1);
 
