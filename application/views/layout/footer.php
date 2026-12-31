@@ -3,7 +3,8 @@
     </main>
 
     <footer class="app-footer">
-        <strong>Pemrograman Web</strong> &middot; CodeIgniter 3
+        <div class="float-end d-none d-sm-inline">Tugas 4 Pemrograman Web</div>
+        <strong>Toko Elektronik Sinar Jaya</strong> &middot; CodeIgniter 3 &copy; <?= date('Y') ?>
     </footer>
 
 </div>

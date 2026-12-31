@@ -15,6 +15,7 @@ if (flash.success) {
         title: 'Berhasil',
         text: flash.success,
         timer: 2000,
+        timerProgressBar: true,
         showConfirmButton: false
     });
 }
@@ -167,4 +168,3 @@ if (inputFoto) {
         }, 'image/jpeg', 0.9);
     });
 }
-EOF
