@@ -4,7 +4,10 @@ defined('BASEPATH') OR exit('No direct script access allowed');
 function gambar_url($gambar)
 {
     if ($gambar) {
-        return base_url('assets/img/produk/' . $gambar);
+        $berkas = FCPATH . 'assets/img/produk/' . $gambar;
+        $versi = is_file($berkas) ? '?v=' . filemtime($berkas) : '';
+
+        return base_url('assets/img/produk/' . rawurlencode($gambar)) . $versi;
     }
 
     return base_url('assets/img/default.svg');
